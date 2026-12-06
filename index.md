@@ -10,17 +10,6 @@ I am a [Postdoctoral Research Assistant](https://wias-berlin.de/contact/staff/in
 
 I welcome opportunities for collaboration and discussion.
 
-## Research Interests
-
-- Mathematical foundations of artificial intelligence
-- Scientific machine learning
-- Generative models and sampling
-- Inverse problems and uncertainty quantification
-
-</section>
-
-<section class="cv-section" markdown="1">
-
 ## Short CV
 
 <ul class="cv-list">
@@ -56,6 +45,17 @@ I welcome opportunities for collaboration and discussion.
     </div>
   </li>
 </ul>
+
+</section>
+
+<section class="interests-section" markdown="1">
+
+## Research Interests
+
+- Mathematical foundations of artificial intelligence
+- Scientific machine learning
+- Generative models and sampling
+- Inverse problems and uncertainty quantification
 
 </section>
 

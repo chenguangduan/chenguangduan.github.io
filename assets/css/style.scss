@@ -98,22 +98,16 @@ main.home-layout {
   grid-row: 1;
 }
 
-/* Layer 3: short CV, full width below the photo and introduction. */
-.cv-section {
+/* Below the photo and introduction, full-width sections follow the order
+   of index.md: research interests, publications, awards. */
+.interests-section,
+.publications-section,
+.awards-section {
   grid-column: 1 / -1;
-  grid-row: 2;
 }
 
 .publications-section {
-  grid-column: 1 / -1;
-  grid-row: 3;
   padding-top: 2px;
-}
-
-/* Layer 4: awards, full width below publications. */
-.awards-section {
-  grid-column: 1 / -1;
-  grid-row: 4;
 }
 
 .profile-photo {
@@ -158,14 +152,14 @@ main.home-layout {
 }
 
 .introduction p,
-.cv-section p,
+.interests-section p,
 .publications-section p,
 .awards-section p {
   margin: 0 0 15px;
 }
 
 .introduction h2,
-.cv-section h2,
+.interests-section h2,
 .publications-section h2,
 .awards-section h2 {
   color: var(--text);
@@ -180,7 +174,7 @@ main.home-layout {
   border-bottom: 1px solid var(--line);
 }
 
-.cv-section > h2:first-child,
+.interests-section > h2:first-child,
 .publications-section > h2:first-child,
 .awards-section > h2:first-child {
   margin: 0 0 17px;
@@ -196,13 +190,13 @@ main.home-layout {
   line-height: 1.4;
 }
 
-.introduction ul,
+.interests-section ul,
 .awards-section ul {
   margin: 0;
   padding-left: 22px;
 }
 
-.introduction li,
+.interests-section li,
 .awards-section li {
   margin: 3px 0;
 }
@@ -388,7 +382,7 @@ a:focus {
 
   .profile-column,
   .introduction,
-  .cv-section,
+  .interests-section,
   .publications-section,
   .awards-section {
     grid-column: 1;
@@ -400,18 +394,6 @@ a:focus {
 
   .introduction {
     grid-row: 2;
-  }
-
-  .cv-section {
-    grid-row: 3;
-  }
-
-  .publications-section {
-    grid-row: 4;
-  }
-
-  .awards-section {
-    grid-row: 5;
   }
 
   .cv-list > li,
@@ -429,7 +411,7 @@ a:focus {
   }
 
   .introduction h2,
-  .cv-section h2,
+  .interests-section h2,
   .publications-section h2,
   .awards-section h2 {
     font-size: 20px;
