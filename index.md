@@ -6,7 +6,7 @@ description: Homepage of Chenguang Duan, a researcher in applied mathematics, sc
 
 <section class="introduction" markdown="1">
 
-I am a [Postdoctoral Research Assistant](https://wias-berlin.de/contact/staff/index.jsp?lang=1&uname=duan) in the research group "[Statistical Foundations of Machine Learning and Stochastic Algorithms](https://www.wias-berlin.de/research/rgs/fg6/index.jsp?lang=1)" at the [Weierstrass Institute for Applied Analysis and Stochastics (WIAS)](https://www.wias-berlin.de) in Berlin, working with Prof. Dr. [Johannes Schmidt-Hieber](https://schmidthieber.gitlab.io). My research lies at the intersection of statistics, computational mathematics, and machine learning, with a focus on statistical learning theory, scientific machine learning, generative models, and inverse problems.
+I am a [Postdoctoral Research Assistant](https://wias-berlin.de/contact/staff/index.jsp?lang=1&uname=duan) in the research group "[Statistical Foundations of Machine Learning and Stochastic Algorithms](https://www.wias-berlin.de/research/rgs/fg6/index.jsp?lang=1)" at the [Weierstrass Institute for Applied Analysis and Stochastics](https://www.wias-berlin.de) (WIAS) in Berlin, working with Prof. Dr. [Johannes Schmidt-Hieber](https://schmidthieber.gitlab.io). My research lies at the intersection of statistics, computational mathematics, and machine learning, with a focus on statistical learning theory, scientific machine learning, generative models, and inverse problems.
 
 Welcome opportunities for collaboration and discussion.
 

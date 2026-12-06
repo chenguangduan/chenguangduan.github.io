@@ -216,7 +216,33 @@ a:focus {
   text-decoration-color: currentColor;
 }
 
-/* Paper titles remain the only links with a color treatment. */
+/* Links outside the publications section (profile, introduction, CV,
+   awards) use the accent color. */
+.profile-column a,
+.profile-column a:visited,
+.introduction a,
+.introduction a:visited,
+.interests-section a,
+.interests-section a:visited,
+.awards-section a,
+.awards-section a:visited {
+  color: var(--paper-blue);
+  text-decoration-color: rgba(31, 95, 153, 0.35);
+}
+
+.profile-column a:hover,
+.profile-column a:focus,
+.introduction a:hover,
+.introduction a:focus,
+.interests-section a:hover,
+.interests-section a:focus,
+.awards-section a:hover,
+.awards-section a:focus {
+  color: var(--paper-blue);
+  text-decoration-color: currentColor;
+}
+
+/* In publications, only paper titles get the color treatment. */
 .paper-title a,
 .paper-title a:visited,
 .paper-title a:hover,
