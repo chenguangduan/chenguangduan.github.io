@@ -17,7 +17,7 @@ I welcome opportunities for collaboration and discussion.
     <span class="cv-date">Nov 2026 – present</span>
     <div class="cv-body">
       <p class="cv-role">Postdoctoral Research Assistant</p>
-      <p class="cv-place">Weierstrass Institute for Applied Analysis and Stochastics (WIAS), Berlin</p>
+      <p class="cv-place">Weierstrass Institute for Applied Analysis and Stochastics (WIAS), Berlin, Germany</p>
       <p class="cv-note">Mentor: Prof. Dr. <a href="https://schmidthieber.gitlab.io">Johannes Schmidt-Hieber</a></p>
     </div>
   </li>
@@ -25,7 +25,7 @@ I welcome opportunities for collaboration and discussion.
     <span class="cv-date">Sep 2025 – Oct 2026</span>
     <div class="cv-body">
       <p class="cv-role">Postdoctoral Researcher</p>
-      <p class="cv-place"><a href="https://www.igpm.rwth-aachen.de">Institut für Geometrie und Praktische Mathematik</a>, RWTH Aachen University</p>
+      <p class="cv-place"><a href="https://www.igpm.rwth-aachen.de">Institut für Geometrie und Praktische Mathematik</a>, RWTH Aachen University, Aachen, Germany</p>
       <p class="cv-note">Mentors: Prof. Dr. <a href="https://www.igpm.rwth-aachen.de/team/bachmayr">Markus Bachmayr</a> and Prof. Dr. <a href="https://sc.edu/study/colleges_schools/artsandsciences/mathematics/our_people/directory/dahmen_wolfgang.php">Wolfgang Dahmen</a></p>
     </div>
   </li>
@@ -33,7 +33,7 @@ I welcome opportunities for collaboration and discussion.
     <span class="cv-date">Sep 2020 – Jun 2025</span>
     <div class="cv-body">
       <p class="cv-role">Ph.D. in Computational Mathematics</p>
-      <p class="cv-place">School of Mathematics and Statistics, Wuhan University</p>
+      <p class="cv-place">School of Mathematics and Statistics, Wuhan University, Wuhan, China</p>
       <p class="cv-note">Advisors: Prof. <a href="https://imai.whu.edu.cn/info/1031/2141.htm">Jerry Zhijian Yang</a> and Prof. <a href="https://jszy.whu.edu.cn/jiaoyuling/en/lwcg/1349484/list/index.htm">Yuling Jiao</a></p>
     </div>
   </li>
@@ -41,7 +41,7 @@ I welcome opportunities for collaboration and discussion.
     <span class="cv-date">Sep 2016 – Jun 2020</span>
     <div class="cv-body">
       <p class="cv-role">B.Sc. in Mathematics</p>
-      <p class="cv-place">School of Mathematics and Statistics, Wuhan University</p>
+      <p class="cv-place">School of Mathematics and Statistics, Wuhan University, Wuhan, China</p>
     </div>
   </li>
 </ul>

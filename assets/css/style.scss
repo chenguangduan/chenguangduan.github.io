@@ -70,8 +70,8 @@ header.site-header {
 /* Layer 2: profile column and introduction; layer 3 spans both columns. */
 main.home-layout {
   display: grid;
-  grid-template-columns: 280px minmax(0, 1fr);
-  column-gap: 52px;
+  grid-template-columns: 220px minmax(0, 1fr);
+  column-gap: 58px;
   row-gap: 48px;
   width: 100%;
 }
@@ -112,8 +112,8 @@ main.home-layout {
 
 .profile-photo {
   display: block;
-  width: 240px;
-  height: 240px;
+  width: 185px;
+  height: 185px;
   margin: 0 0 20px;
   border-radius: 50%;
   object-fit: cover;
@@ -344,14 +344,14 @@ a:focus {
   }
 
   main.home-layout {
-    grid-template-columns: 230px minmax(0, 1fr);
+    grid-template-columns: 190px minmax(0, 1fr);
     column-gap: 34px;
     row-gap: 42px;
   }
 
   .profile-photo {
-    width: 200px;
-    height: 200px;
+    width: 165px;
+    height: 165px;
   }
 }
 
@@ -402,8 +402,8 @@ a:focus {
   }
 
   .profile-photo {
-    width: 170px;
-    height: 170px;
+    width: 150px;
+    height: 150px;
   }
 
   .profile-links {
@@ -426,7 +426,7 @@ a:focus {
   }
 
   main.home-layout {
-    grid-template-columns: 220px minmax(0, 1fr);
+    grid-template-columns: 180px minmax(0, 1fr);
     column-gap: 32px;
   }
 
