@@ -8,8 +8,6 @@ description: Homepage of Chenguang Duan, a researcher in applied mathematics, sc
 
 I am a [Postdoctoral Research Assistant](https://wias-berlin.de/contact/staff/index.jsp?lang=1&uname=duan) in the research group "[Statistical Foundations of Machine Learning and Stochastic Algorithms](https://www.wias-berlin.de/research/rgs/fg6/index.jsp?lang=1)" at the [Weierstrass Institute for Applied Analysis and Stochastics (WIAS)](https://www.wias-berlin.de) in Berlin, working with Prof. Dr. [Johannes Schmidt-Hieber](https://schmidthieber.gitlab.io). My research lies at the intersection of statistics, computational mathematics, and machine learning, with a focus on statistical learning theory, scientific machine learning, generative models, and inverse problems.
 
-From 2027 to 2029, I will hold a [Humboldt Research Fellowship for Postdocs](https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship) from the Alexander von Humboldt Foundation, hosted by Prof. Dr. [Markus Bachmayr](https://www.igpm.rwth-aachen.de/team/bachmayr) (RWTH Aachen University) and Prof. Dr. [Gabriele Steidl](https://www.tu.berlin/imageanalysis/ueber-uns/team/prof-dr-gabriele-steidl) (TU Berlin).
-
 I welcome opportunities for collaboration and discussion.
 
 ## Research Interests
@@ -164,7 +162,7 @@ I welcome opportunities for collaboration and discussion.
 ## Awards and Fellowships
 
 <ul class="dated-list">
-  <li><span class="dated-year">2027 – 2029</span><span>Humboldt Research Fellowship for Postdocs, Alexander von Humboldt Foundation, Germany</span></li>
+  <li><span class="dated-year">2027 – 2029</span><span><a href="https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship">Humboldt Research Fellowship for Postdocs</a>, Alexander von Humboldt Foundation, Germany<br><span class="award-note">Hosts: Prof. Dr. <a href="https://www.igpm.rwth-aachen.de/team/bachmayr">Markus Bachmayr</a> (RWTH Aachen University) and Prof. Dr. <a href="https://www.tu.berlin/imageanalysis/ueber-uns/team/prof-dr-gabriele-steidl">Gabriele Steidl</a> (TU Berlin)</span></span></li>
   <li><span class="dated-year">2025</span><span>18th East Asia Section of SIAM (EASIAM) Student Paper Prize, Second Prize</span></li>
   <li><span class="dated-year">2022</span><span>National Scholarship, Wuhan University, China</span></li>
 </ul>
@@ -189,7 +187,6 @@ I welcome opportunities for collaboration and discussion.
     <div class="talk-body">
       <p class="talk-title">Diffusion Models for Posterior Sampling on Infinite-Dimensional Spaces</p>
       <p class="talk-venue">Frontiers in Statistical Machine Learning (FSML 2026) · Split, Croatia</p>
-      <p class="talk-kind">Talk</p>
     </div>
   </li>
   <li>
@@ -197,7 +194,6 @@ I welcome opportunities for collaboration and discussion.
     <div class="talk-body">
       <p class="talk-title">Diffusion Models for Posterior Sampling on Infinite-Dimensional Spaces</p>
       <p class="talk-venue">23rd Annual Berlin–Oxford Young Researchers Meeting on Applied Stochastic Analysis · Berlin, Germany</p>
-      <p class="talk-kind">Talk</p>
     </div>
   </li>
   <li>
@@ -309,7 +305,6 @@ I welcome opportunities for collaboration and discussion.
     <div class="talk-body">
       <p class="talk-title">Semi-Supervised Deep Sobolev Regression: Estimation, Variable Selection, and Beyond</p>
       <p class="talk-venue">The 18th East Asia Section of SIAM (EASIAM) Annual Conference, De La Salle University · Manila, Philippines</p>
-      <p class="talk-kind">Talk</p>
     </div>
   </li>
   <li>
@@ -317,7 +312,6 @@ I welcome opportunities for collaboration and discussion.
     <div class="talk-body">
       <p class="talk-title">Semi-Supervised Deep Sobolev Regression: Estimation, Variable Selection, and Beyond</p>
       <p class="talk-venue">The 3rd Joint Conference on Statistics and Data Science (JCSDS) in China · Hangzhou, China</p>
-      <p class="talk-kind">Talk</p>
     </div>
   </li>
   <li>
