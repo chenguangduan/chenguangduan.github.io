@@ -25,7 +25,7 @@ Welcome opportunities for collaboration and discussion.
     <span class="cv-date">Sep 2025 – Oct 2026</span>
     <div class="cv-body">
       <p class="cv-role">Postdoctoral Researcher</p>
-      <p class="cv-place"><a href="https://www.igpm.rwth-aachen.de">Institut für Geometrie und Praktische Mathematik</a>, RWTH Aachen University, Aachen, Germany</p>
+      <p class="cv-place"><a href="https://www.igpm.rwth-aachen.de">Institut für Geometrie und Praktische Mathematik</a>, RWTH Aachen, Aachen, Germany</p>
       <p class="cv-note">Mentors: Prof. Dr. <a href="https://www.igpm.rwth-aachen.de/team/bachmayr">Markus Bachmayr</a> and Prof. Dr. <a href="https://sc.edu/study/colleges_schools/artsandsciences/mathematics/our_people/directory/dahmen_wolfgang.php">Wolfgang Dahmen</a></p>
     </div>
   </li>
