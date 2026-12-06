@@ -8,7 +8,7 @@ description: Homepage of Chenguang Duan, a researcher in applied mathematics, sc
 
 I am a [Postdoctoral Research Assistant](https://wias-berlin.de/contact/staff/index.jsp?lang=1&uname=duan) in the research group "[Statistical Foundations of Machine Learning and Stochastic Algorithms](https://www.wias-berlin.de/research/rgs/fg6/index.jsp?lang=1)" at the [Weierstrass Institute for Applied Analysis and Stochastics (WIAS)](https://www.wias-berlin.de) in Berlin, working with Prof. Dr. [Johannes Schmidt-Hieber](https://schmidthieber.gitlab.io). My research lies at the intersection of statistics, computational mathematics, and machine learning, with a focus on statistical learning theory, scientific machine learning, generative models, and inverse problems.
 
-I welcome opportunities for collaboration and discussion.
+Welcome opportunities for collaboration and discussion.
 
 ## Short CV
 
@@ -166,7 +166,7 @@ I welcome opportunities for collaboration and discussion.
 ## Awards and Fellowships
 
 <ul class="dated-list">
-  <li><span class="dated-year">2027 – 2029</span><span><a href="https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship">Humboldt Research Fellowship for Postdocs</a>, Alexander von Humboldt Foundation, Germany<br><span class="award-note">Hosts: Prof. Dr. <a href="https://www.igpm.rwth-aachen.de/team/bachmayr">Markus Bachmayr</a> (RWTH Aachen University) and Prof. Dr. <a href="https://www.tu.berlin/imageanalysis/ueber-uns/team/prof-dr-gabriele-steidl">Gabriele Steidl</a> (TU Berlin)</span></span></li>
+  <li><span class="dated-year">2027</span><span><a href="https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship">Humboldt Research Fellowship for Postdocs</a>, Alexander von Humboldt Foundation, Germany<br><span class="award-note">Hosts: Prof. Dr. <a href="https://www.igpm.rwth-aachen.de/team/bachmayr">Markus Bachmayr</a> (RWTH Aachen) and Prof. Dr. <a href="https://www.tu.berlin/imageanalysis/ueber-uns/team/prof-dr-gabriele-steidl">Gabriele Steidl</a> (TU Berlin)</span></span></li>
   <li><span class="dated-year">2025</span><span>18th East Asia Section of SIAM (EASIAM) Student Paper Prize, Second Prize</span></li>
   <li><span class="dated-year">2022</span><span>National Scholarship, Wuhan University, China</span></li>
 </ul>
