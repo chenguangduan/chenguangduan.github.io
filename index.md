@@ -27,6 +27,7 @@ Welcome opportunities for collaboration and discussion.
       <p class="cv-role">Postdoctoral Researcher</p>
       <p class="cv-place"><a href="https://www.igpm.rwth-aachen.de">Institut für Geometrie und Praktische Mathematik</a>, RWTH Aachen, Aachen, Germany</p>
       <p class="cv-note">Mentors: Prof. Dr. <a href="https://www.igpm.rwth-aachen.de/team/bachmayr">Markus Bachmayr</a> and Prof. Dr. <a href="https://sc.edu/study/colleges_schools/artsandsciences/mathematics/our_people/directory/dahmen_wolfgang.php">Wolfgang Dahmen</a></p>
+      <p class="cv-note">Funded by <a href="https://sfb1481.rwth-aachen.de">SFB 1481: Sparsity and Singular Structures</a></p>
     </div>
   </li>
   <li>
