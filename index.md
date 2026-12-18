@@ -129,7 +129,7 @@ Welcome opportunities for collaboration and discussion.
   <p class="paper-authors">with <a href="https://zhao-ding.com">Zhao Ding</a>, <a href="https://jszy.whu.edu.cn/jiaoyuling/en/lwcg/1349484/list/index.htm">Yuling Jiao</a>, and <a href="https://imai.whu.edu.cn/info/1031/2141.htm">Jerry Zhijian Yang</a></p>
   <p class="paper-venue"><em>IEEE Transactions on Information Theory</em> (2025)</p>
   <p class="paper-award"><strong>Award:</strong> 18th EASIAM Student Paper Prize, Second Prize</p>
-  <p class="paper-links"><a href="https://ieeexplore.ieee.org/document/10858754">Journal</a> · <a href="https://arxiv.org/abs/2401.04535">arXiv</a> · <a href="docs/Semi_Supervised_Deep_Sobolev_Regression_Estimation_and_Variable_Selection_by_ReQU_Neural_Network.pdf">PDF</a> · <a href="docs/Semi_Supervised_Deep_Sobolev_Regression_Estimation_and_Variable_Selection_by_ReQU_Neural_Network_slides.pdf">slides</a></p>
+  <p class="paper-links"><a href="https://ieeexplore.ieee.org/document/10858754">journal</a> · <a href="https://arxiv.org/abs/2401.04535">arXiv</a> · <a href="docs/Semi_Supervised_Deep_Sobolev_Regression_Estimation_and_Variable_Selection_by_ReQU_Neural_Network.pdf">PDF</a> · <a href="docs/Semi_Supervised_Deep_Sobolev_Regression_Estimation_and_Variable_Selection_by_ReQU_Neural_Network_slides.pdf">slides</a></p>
 </div>
 
 <div class="publication">
