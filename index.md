@@ -69,8 +69,7 @@ Welcome opportunities for collaboration and discussion.
 <div class="publication">
   <p class="paper-title"><a href="https://arxiv.org/pdf/2610.10278">Neural Sampling with Reweighted Normalizing Flows via the Wasserstein–Fisher–Rao JKO Scheme</a></p>
   <p class="paper-authors">with <a href="https://johertrich.github.io">Johannes Hertrich</a> and <a href="https://www.tu.berlin/imageanalysis/ueber-uns/team/prof-dr-gabriele-steidl">Gabriele Steidl</a></p>
-  <p class="paper-links"><a href="https://arxiv.org/abs/2610.10278">arXiv</a> · <a href="https://arxiv.org/pdf/2610.10278">PDF</a></p> · <a href="https://github.com/burning489/SSLS">Code</a></p>
-</div>
+  <p class="paper-links"><a href="https://arxiv.org/abs/2610.10278">arXiv</a> · <a href="https://arxiv.org/pdf/2610.10278">PDF</a></p> · <a href="https://github.com/chenguangduan/Wasserstein--Fisher--Rao-JKO-Scheme">Code</a></p>
 </div>
 
 <div class="publication">
