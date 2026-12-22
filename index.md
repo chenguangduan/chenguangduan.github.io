@@ -85,12 +85,6 @@ Welcome opportunities for collaboration and discussion.
 </div>
 
 <div class="publication">
-  <p class="paper-title"><a href="https://arxiv.org/pdf/2601.08527">Sampling via Stochastic Interpolants by Langevin-based Velocity and Initialization Estimation in Flow ODEs</a></p>
-  <p class="paper-authors">with <a href="https://jszy.whu.edu.cn/jiaoyuling/en/lwcg/1349484/list/index.htm">Yuling Jiao</a>, <a href="https://www.tu.berlin/imageanalysis/ueber-uns/team/prof-dr-gabriele-steidl">Gabriele Steidl</a>, <a href="https://ilhtt.github.io/wald.github.io/">Christian Wald</a>, <a href="https://imai.whu.edu.cn/info/1031/2141.htm">Jerry Zhijian Yang</a>, and Ruizhe Zhang</p>
-  <p class="paper-links"><a href="https://arxiv.org/abs/2601.08527">arXiv</a> · <a href="https://arxiv.org/pdf/2601.08527">PDF</a></p>
-</div>
-
-<div class="publication">
   <p class="paper-title"><a href="https://arxiv.org/pdf/2601.06514">Inference-Time Alignment for Diffusion Models via Variationally Stable Doob's Matching</a></p>
   <p class="paper-authors">with <a href="https://sites.google.com/site/bryanchangjinyuan/">Jinyuan Chang</a>, <a href="https://jszy.whu.edu.cn/jiaoyuling/en/lwcg/1349484/list/index.htm">Yuling Jiao</a>, Ruoxuan Li, Yi Xu, and <a href="https://imai.whu.edu.cn/info/1031/2141.htm">Jerry Zhijian Yang</a></p>
   <p class="paper-links"><a href="https://arxiv.org/abs/2601.06514">arXiv</a> · <a href="https://arxiv.org/pdf/2601.06514">PDF</a></p>
@@ -109,6 +103,13 @@ Welcome opportunities for collaboration and discussion.
 </div>
 
 ## Selected Publications
+
+<div class="publication">
+  <p class="paper-title"><a href="https://arxiv.org/pdf/2601.08527">Sampling via Stochastic Interpolants by Langevin-based Velocity and Initialization Estimation in Flow ODEs</a></p>
+  <p class="paper-authors">with <a href="https://jszy.whu.edu.cn/jiaoyuling/en/lwcg/1349484/list/index.htm">Yuling Jiao</a>, <a href="https://www.tu.berlin/imageanalysis/ueber-uns/team/prof-dr-gabriele-steidl">Gabriele Steidl</a>, <a href="https://ilhtt.github.io/wald.github.io/">Christian Wald</a>, <a href="https://imai.whu.edu.cn/info/1031/2141.htm">Jerry Zhijian Yang</a>, and Ruizhe Zhang</p>
+  <p class="paper-venue"><em>SIAM/ASA Journal on Uncertainty Quantification</em> (2027)</p>
+  <p class="paper-links"><a href="https://arxiv.org/abs/2601.08527">arXiv</a> · <a href="https://arxiv.org/pdf/2601.08527">PDF</a></p>
+</div>
 
 <div class="publication">
   <p class="paper-title"><a href="docs/Nonlinear_Assimilation_via_Score-based_Sequential_Langevin_Sampling.pdf">Nonlinear Assimilation via Score-based Sequential Langevin Sampling</a></p>
