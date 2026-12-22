@@ -17,7 +17,7 @@ Welcome opportunities for collaboration and discussion.
     <span class="cv-date">Nov 2026 – present</span>
     <div class="cv-body">
       <p class="cv-role">Postdoctoral Research Assistant</p>
-      <p class="cv-place">Weierstrass Institute for Applied Analysis and Stochastics (WIAS), Berlin, Germany</p>
+      <p class="cv-place"><a href="https://www.wias-berlin.de/index.jsp?lang=1">Weierstrass Institute for Applied Analysis and Stochastics</a> (WIAS), Berlin, Germany</p>
       <p class="cv-note">Mentor: Prof. Dr. <a href="https://schmidthieber.gitlab.io">Johannes Schmidt-Hieber</a></p>
     </div>
   </li>
