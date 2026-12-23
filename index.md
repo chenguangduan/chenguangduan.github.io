@@ -169,7 +169,7 @@ Welcome opportunities for collaboration and discussion.
 
 <ul class="dated-list">
   <li><span class="dated-year">2026</span><span><a href="https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship">Humboldt Research Fellowship for Postdocs</a>, Alexander von Humboldt Foundation, Germany<br><span class="award-note">Hosts: Prof. Dr. <a href="https://www.igpm.rwth-aachen.de/team/bachmayr">Markus Bachmayr</a> (RWTH Aachen) and Prof. Dr. <a href="https://www.tu.berlin/imageanalysis/ueber-uns/team/prof-dr-gabriele-steidl">Gabriele Steidl</a> (TU Berlin)</span></span></li>
-  <li><span class="dated-year">2025</span><span>18th East Asia Section of SIAM (EASIAM) Student Paper Prize, Second Prize</span></li>
+  <li><span class="dated-year">2025</span><span><a href="http://www.easiam.org/prizes.html">18th East Asia Section of SIAM (EASIAM) Student Paper Prize</a>, Second Prize</span></li>
   <li><span class="dated-year">2022</span><span>National Scholarship, Ministry of Education of China, China</span></li>
 </ul>
 
