@@ -128,7 +128,7 @@ Welcome opportunities for collaboration and discussion.
 <div class="publication">
   <p class="paper-title"><a href="docs/Semi_Supervised_Deep_Sobolev_Regression_Estimation_and_Variable_Selection_by_ReQU_Neural_Network.pdf">Semi-Supervised Deep Sobolev Regression: Estimation and Variable Selection by ReQU Neural Network</a></p>
   <p class="paper-authors">with <a href="https://zhao-ding.com">Zhao Ding</a>, <a href="https://jszy.whu.edu.cn/jiaoyuling/en/lwcg/1349484/list/index.htm">Yuling Jiao</a>, and <a href="https://imai.whu.edu.cn/info/1031/2141.htm">Jerry Zhijian Yang</a></p>
-  <p class="paper-venue">IEEE Transactions on Information Theory (2025)</p>
+  <p class="paper-venue">IEEE Transactions on Information Theory, vol. 71, no. 4, pp. 2955--2981, 2025</p>
   <p class="paper-award"><strong>Award:</strong> 18th EASIAM Student Paper Prize, Second Prize</p>
   <p class="paper-links"><a href="https://ieeexplore.ieee.org/document/10858754">journal</a> · <a href="https://arxiv.org/abs/2401.04535">arXiv</a> · <a href="docs/Semi_Supervised_Deep_Sobolev_Regression_Estimation_and_Variable_Selection_by_ReQU_Neural_Network.pdf">PDF</a> · <a href="docs/Semi_Supervised_Deep_Sobolev_Regression_Estimation_and_Variable_Selection_by_ReQU_Neural_Network_slides.pdf">slides</a></p>
 </div>
@@ -136,28 +136,28 @@ Welcome opportunities for collaboration and discussion.
 <div class="publication">
   <p class="paper-title"><a href="docs/Recovering_the_Source_Term_in_Elliptic_Equation_via_Deep_Learning_Method_and_Convergence_Analysis.pdf">Recovering the Source Term in Elliptic Equation via Deep Learning: Method and Convergence Analysis</a></p>
   <p class="paper-authors">with <a href="https://jszy.whu.edu.cn/jiaoyuling/en/lwcg/1349484/list/index.htm">Yuling Jiao</a>, <a href="https://imai.whu.edu.cn/info/1031/2141.htm">Jerry Zhijian Yang</a>, and <a href="https://math.pku.edu.cn/pzhang/en/">Pingwen Zhang</a></p>
-  <p class="paper-venue">East Asian Journal on Applied Mathematics (2024)</p>
+  <p class="paper-venue">East Asian Journal on Applied Mathematics, vol. 14, No. 3, pp. 460--489, 2024</p>
   <p class="paper-links"><a href="https://www.global-sci.com/EAJAM/article/view/9658">journal</a> · <a href="docs/Recovering_the_Source_Term_in_Elliptic_Equation_via_Deep_Learning_Method_and_Convergence_Analysis.pdf">PDF</a></p>
 </div>
 
 <div class="publication">
   <p class="paper-title"><a href="docs/Current_Density_Impedance_Imaging_with_PINNs.pdf">Current Density Impedance Imaging with PINNs</a></p>
   <p class="paper-authors">with Junjun Huang, <a href="https://jszy.whu.edu.cn/jiaoyuling/en/lwcg/1349484/list/index.htm">Yuling Jiao</a>, <a href="https://scholar.google.com/citations?user=SIJCkXcAAAAJ&hl=en">Xiliang Lu</a>, and <a href="https://imai.whu.edu.cn/info/1031/2141.htm">Jerry Zhijian Yang</a></p>
-  <p class="paper-venue">Journal of Computational and Applied Mathematics (2024)</p>
+  <p class="paper-venue">Journal of Computational and Applied Mathematics, vol. 452, pp. 116120, 2024</p>
   <p class="paper-links"><a href="https://www.sciencedirect.com/science/article/pii/S0377042724003698">journal</a> · <a href="https://arxiv.org/abs/2306.13881">arXiv</a> · <a href="docs/Current_Density_Impedance_Imaging_with_PINNs.pdf">PDF</a></p>
 </div>
 
 <div class="publication">
   <p class="paper-title"><a href="docs/Deep_Ritz_Methods_for_Laplace_Equations_with_Dirichlet_Boundary_Condition.pdf">Deep Ritz Methods for Laplace Equations with Dirichlet Boundary Condition</a></p>
   <p class="paper-authors">with <a href="https://jszy.whu.edu.cn/jiaoyuling/en/lwcg/1349484/list/index.htm">Yuling Jiao</a>, <a href="https://scholar.google.com/citations?user=P6EcP_UAAAAJ&hl=en">Yanming Lai</a>, <a href="https://scholar.google.com/citations?user=SIJCkXcAAAAJ&hl=en">Xiliang Lu</a>, Qimeng Quan, and <a href="https://imai.whu.edu.cn/info/1031/2141.htm">Jerry Zhijian Yang</a></p>
-  <p class="paper-venue">CSIAM Transactions on Applied Mathematics (2022)</p>
+  <p class="paper-venue">CSIAM Transactions on Applied Mathematics, vol. 3, no. 4, pp. 761--791, 2022</p>
   <p class="paper-links"><a href="https://www.global-sci.com/csiam-am/article/view/7817">journal</a> · <a href="https://arxiv.org/abs/2111.02009">arXiv</a> · <a href="docs/Deep_Ritz_Methods_for_Laplace_Equations_with_Dirichlet_Boundary_Condition.pdf">PDF</a></p>
 </div>
 
 <div class="publication">
   <p class="paper-title"><a href="docs/Convergence_Rate_Analysis_for_Deep_Ritz_Method.pdf">Convergence Rate Analysis for Deep Ritz Method</a></p>
   <p class="paper-authors">with <a href="https://jszy.whu.edu.cn/jiaoyuling/en/lwcg/1349484/list/index.htm">Yuling Jiao</a>, <a href="https://scholar.google.com/citations?user=P6EcP_UAAAAJ&hl=en">Yanming Lai</a>, Dingwei Li, <a href="https://scholar.google.com/citations?user=SIJCkXcAAAAJ&hl=en">Xiliang Lu</a>, and <a href="https://imai.whu.edu.cn/info/1031/2141.htm">Jerry Zhijian Yang</a></p>
-  <p class="paper-venue">Communications in Computational Physics (2022)</p>
+  <p class="paper-venue">Communications in Computational Physics, vol. 31, no. 4, pp. 1020--1048, 2022</p>
   <p class="paper-links"><a href="https://www.global-sci.com/cicp/article/view/7054">journal</a> · <a href="https://arxiv.org/abs/2103.13330">arXiv</a> · <a href="docs/Convergence_Rate_Analysis_for_Deep_Ritz_Method.pdf">PDF</a></p>
 </div>
 
